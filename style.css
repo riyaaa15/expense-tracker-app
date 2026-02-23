@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+    background: linear-gradient(
+        #738fbd,
+        #a8c3d4,
+        #dbd6df,
+        #eec6c7,
+        #db88a4,
+        #cc8eb1
+    );
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+    min-height: 100vh;
+}
+.container{
+    width: 600px;
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 25px;
+    background: #ffffff26;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid #ffffff4d;
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.15),
+        inset 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+h1{
+    letter-spacing: 10px;
+    color: #fff;
+    font-weight: 200;
+}
+
+input{
+    height: 40px;
+    width: 250px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    padding: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.488);
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    color: #000;
+    outline: none;
+}
+
+.add{
+    height: 35px;
+    width: 90px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    color:  #4b4949d9;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.532);
+    background: rgba(255,255,255,0.25);
+    transition: 0.3s ease;
+    outline: none;
+}
+
+.add:hover{
+    background: rgba(255, 255, 255, 0.533);
+}
+
+h3{
+    color: #dd1f1f;
+}
+
+.clear{
+     height: 35px;
+    width: 90px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    color:  #4b4949d9;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.532);
+    background: rgba(238, 87, 87, 0.426);
+    transition: 0.3s ease;
+    visibility: hidden;
+}
+
+.clear:hover{
+      background: rgba(242, 39, 39, 0.603);
+}
+
+.delete-btn{
+     height: 20px;
+    width: 50px;
+    border-radius: 10px;
+    color:  #4b4949d9;
+    cursor: pointer;
+    margin-left: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.532);
+    background: rgba(248, 192, 192, 0.84);
+    transition: 0.3s ease;
+    font-size: 11px;
+    outline: none;
+}
+
+.delete-btn:hover {
+    background: rgba(248, 159, 159, 0.84);
+}
+
+.item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   font-size: 14px;
+   padding: 5px 8px ;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-height: 250px;
+    overflow-y: auto;
+     scrollbar-width: thin;
+    scrollbar-color: rgba(0,0,0,0.1) transparent;
+}
